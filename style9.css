@@ -1,0 +1,55 @@
+body{
+    display:flex;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.main{
+    width:800px;
+    border:3px solid blue;
+    padding:20px;
+}
+
+/* Top section */
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.big-box{
+    width:300px;
+    height:120px;
+    border:3px solid blue;
+}
+
+.small-group{
+    display:flex;
+    gap:20px;
+}
+
+.small-box{
+    width:60px;
+    height:60px;
+    border:3px solid blue;
+}
+
+/* Divider line */
+.line{
+    border-top:3px solid blue;
+    margin:30px 0;
+}
+
+/* Bottom section */
+.bottom{
+    border:3px solid blue;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.bottom-box{
+    width:180px;
+    height:120px;
+    border:3px solid blue;
+}

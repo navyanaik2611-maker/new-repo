@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Grid Design</title>
+
+<style>
+body{
+    background:#eaeaea;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.box{
+    height:120px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+    border-radius:8px;
+}
+
+
+.yellow{ background:linear-gradient(to right,#f6c44f,#f2a400); }
+.blue{ background:linear-gradient(to right,#5fb3e6,#2196f3); }
+.red{ background:linear-gradient(to right,#ef5350,#e53935); }
+.green{ background:linear-gradient(to right,#26a69a,#009688); }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="box yellow">YAY!</div>
+<div class="box blue">FLEXBOX 4EVR!</div>
+<div class="box red">&#128054;</div>
+<div class="box yellow">EASY!</div>
+
+<div class="box blue">&#128077;</div>
+<div class="box red">1 OF UR 5 A DAY! &#127827;</div>
+<div class="box yellow">&#128640;</div>
+<div class="box green">SUPER GOOD!</div>
+
+<div class="box blue">GIVES YOU HEALTH! &#10084;</div>
+<div class="box yellow">&#128293;</div>
+<div class="box green">DELICIOUS! &#127789;</div>
+<div class="box red">WIN!! &#127941;</div>
+
+<div class="box green">LIFE CHANGING!</div>
+<div class="box blue">U WON'T BELIEVE WHAT HAPPENED NEXT</div>
+
+</div>
+
+</body>
+</html>

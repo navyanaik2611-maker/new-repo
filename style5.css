@@ -1,0 +1,42 @@
+*{
+    div{ 
+        border:2px solid black;
+    }
+}
+.main{
+    max-width: 500px;
+    height:500px;
+    display: flex;
+flex-direction: column;
+
+.top{
+    
+    flex:1;
+}
+.bottom{
+    display:flex;
+    flex:2;
+    flex-direction: row;
+}
+.left{
+    
+    flex:1;
+
+}
+.right{
+    display:flex;
+    flex:3;
+  flex-direction: column;
+
+.right-top{
+    
+    flex:3;
+}
+
+.right-bottom{
+    
+    flex:1;
+
+}
+}
+}

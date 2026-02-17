@@ -1,0 +1,48 @@
+*/{
+    div{ 
+        border:2px solid black;
+    }
+}
+.main{
+    max-width: 700px;
+    height:500px;
+    flex-direction: row;
+}
+.main{
+    display:flex;
+    border:2px solid red;
+    height:100vh
+    width=100%;
+flex-direction: column;
+}
+.top{
+flex:2;
+ display:flex;
+ border:2px solid black
+ 
+}
+
+.middle{
+flex:2;
+ display:flex;
+ border:2px solid black
+}
+.bottom{
+flex:2;
+ display:flex;
+ border:1px solid black
+ flex:2;
+}
+.left{
+ flex:2;
+ display: flex;
+}
+.middle{
+ flex:2;
+display: flex;
+}
+.right{
+ flex:2;
+display:flex;
+}
+
